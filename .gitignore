@@ -1,0 +1,43 @@
+# Secrets — NEVER commit
+.env
+.env.*
+!.env.example
+*.token
+credentials.json
+account_info.json
+
+# Logs (may contain tokens, chat IDs, account numbers)
+*.log
+logs/
+bot.log
+watcher.log
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+*.egg-info/
+
+# Node (TradingView MCP)
+node_modules/
+
+# State files (may contain trade IDs / account)
+pending_signals.json
+active_positions.json
+pending_limits.json
+last_analysis.json
+auto_analysis_state.json
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+
+# MT5 bridge files (live state)
+pt_*.txt
+pt_*.json
